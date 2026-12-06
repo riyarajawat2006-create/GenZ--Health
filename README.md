@@ -4,7 +4,7 @@ Remote patient monitoring prototype for rural Uttar Pradesh. It helps ASHA worke
 
 > All patients, vitals and alerts are **simulated**. This is a prototype, not a medical device. It does not diagnose.
 
-**Live demo:** `https://<your-username>.github.io/genz-health/`
+**Live demo:** `https://riyarajawat2006-create.github.io/GenZ--Health/
 
 ## Features
 
