@@ -1,0 +1,13 @@
+{
+  "name": "genz-health",
+  "version": "1.0.0",
+  "description": "Remote patient monitoring prototype for rural Uttar Pradesh. Single-file web app (index.html) with NEWS2-style risk scoring and early-warning forecast. Simulated data only.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node test_scoring.js"
+  },
+  "keywords": ["healthcare", "remote-monitoring", "NEWS2", "ASHA", "rural-health", "hackathon"],
+  "license": "MIT",
+  "private": true
+}

@@ -1,0 +1,17 @@
+# Genz Health: environment variables
+#
+# The current prototype (index.html) is a single static file.
+# It needs NO API keys and NO backend. Data is simulated and
+# stored only in the browser (localStorage).
+#
+# The optional AI features (shift briefing, daily routine, chat) use the
+# AI sample hook that the host page provides (window.claude). If it is
+# missing, the app shows built-in fallback text instead.
+#
+# Copy this file to .env ONLY if you later add a backend. Never commit real keys.
+
+# --- Optional, for a future backend (not used by index.html today) ---
+# AI_API_KEY=your_key_here
+# SMS_GATEWAY_API_KEY=your_key_here
+# SMS_SENDER_ID=GENZHL
+# DATABASE_URL=postgres://user:password@localhost:5432/genzhealth
